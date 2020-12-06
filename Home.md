@@ -1,7 +1,11 @@
 Welcome to the jands-cardbus wiki!
 
 
-CPU Used in Event 4 and Echelon series... https://www.nxp.com/docs/en/reference-manual/MCF5202UMAD.pdf
+CPU Used in Event 4 and Echelon series...
+
+Datasheet https://www.nxp.com/docs/en/reference-manual/MCF5202UMAD.pdf
+Manual https://www.nxp.com/docs/en/reference-manual/MCF5202UM.pdf
+
 
 
 
