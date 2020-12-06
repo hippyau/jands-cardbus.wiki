@@ -1,6 +1,9 @@
 Welcome to the jands-cardbus wiki!
 
 
+CPU Used in Event 4 and Echelon series... https://www.nxp.com/docs/en/reference-manual/MCF5202UMAD.pdf
+
+
 
 _Jands Echelon Hog 1000 onboard LCD_
 
